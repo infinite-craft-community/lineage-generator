@@ -21,8 +21,7 @@
   "scripts": {
     "test": "bun test tests/hybrid.test.ts tests/infinibrowser.test.ts tests/infinibrowser-alternative-depth-calculation.test.ts",
     "test:catstone": "bun test tests/catstone.test.ts --timeout=60000",
-    "lint": "oxlint",
-    "format": "oxfmt",
+    "format": "bun fmt",
     "prof": "bun --cpu-prof-md --cpu-prof-dir ./profiling/profilings profiling/index.ts",
     "bench": "bun --expose-gc benchmarks/fast.ts",
     "bench:catstone": "bun --expose-gc benchmarks/catstone.ts",
@@ -37,12 +36,9 @@
     "@gameroman/config": "0.3.0",
     "@infinite-craft/dom-types": "0.0.4",
     "@savefile/fixtures": "0.0.1",
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.5.0",
     "mitata": "1.0.34",
-    "oxfmt": "0.75.0",
-    "oxlint": "1.90.0",
-    "oxlint-tsgolint": "7.0.2005",
-    "tsdown": "0.23.4",
-    "typescript": "7.0.2"
+    "tsdown": "0.23.11",
+    "typescript": "7.1.2"
   }
 }
